@@ -75,9 +75,13 @@ The filter uses a discrete-time numerical approximation (Euler's method) of a co
 
 HOW TO RUN THE SIMULATION
 cd ~/VSDBabySoC
+
 make pre_synth_sim
+
 iverilog -g2012 -o output/pre_synth_sim/rc_sim_2ns.out -DPRE_SYNTH_SIM -I src/include -I src/module -I output/compiled_tlv src/module/testbench.v src/module/rc_filter.v
+
 vvp output/pre_synth_sim/rc_sim_2ns.out
+
 gtkwave output/pre_synth_sim/rc_2ns.vcd
 
 CONCLUSION
