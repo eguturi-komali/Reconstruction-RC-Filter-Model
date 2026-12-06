@@ -74,6 +74,7 @@ Why is time-step (dt) accuracy important?
 The filter uses a discrete-time numerical approximation (Euler's method) of a continuous RC circuit. If dt is too large compared to tau, the approximation becomes inaccurate or unstable. Keeping dt = 1.0 ns ensures clean, stable results.
 
 HOW TO RUN THE SIMULATION
+
 cd ~/VSDBabySoC
 
 make pre_synth_sim
