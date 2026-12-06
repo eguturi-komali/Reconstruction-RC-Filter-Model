@@ -1,11 +1,14 @@
 RECONSTRUCTION (RC) FILTER MODEL FOR VSDBABYSOC
+
 Task 24: Design, Verilog Modeling, Simulation, and Analysis of a First-Order RC Low-Pass Reconstruction Filter
 
 PROJECT OVERVIEW
+
 In mixed-signal Systems-on-Chip (SoCs) like VSDBabySoC, the Digital-to-Analog Converter (DAC) translates discrete 10-bit digital values from the RISC-V core into analog voltage levels. Because the DAC updates at discrete clock intervals, its raw output exhibits sharp, staircase-like transitions.
 This project models and integrates a first-order RC Low-Pass Reconstruction Filter after the avsddac module using Icarus Verilog and GTKWave. The goal is to attenuate high-frequency switching steps and reconstruct a smooth, continuous-like analog waveform across three distinct time constants (tau = 2 ns, 10 ns, and 50 ns).
 
 SYSTEM ARCHITECTURE
+
 The PLL (avsdpll) supplies the system clock (CLK) to the RVMYTH (RISC-V) processor, which drives 10-bit digital data (RV_TO_DAC[9:0]) into the DAC (avsddac). The internal analog output (OUT) is routed into the RC Low-Pass Filter (rc_filter.v) to generate the smoothed output (rc_out).
 
 Discrete-Time Filter Equation:
@@ -24,6 +27,7 @@ dt    : Simulation time step (1.0 ns)
 tau   : RC time constant (R * C)
 
 THEORETICAL CALCULATIONS AND PREDICTIONS
+
 From the baseline GTKWave simulation, the clock period (T_CLK) was measured at 50 ns and the DAC waveform period (T_wave) at 16,000 ns (16 us). Following the design rule T_CLK << tau << T_wave, three test values (2 ns, 10 ns, and 50 ns) were selected to evaluate fast, moderate, and slow filter responses.
 
 SIMULATION RESULTS AND WAVEFORM ANALYSIS
