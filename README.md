@@ -31,6 +31,7 @@ THEORETICAL CALCULATIONS AND PREDICTIONS
 From the baseline GTKWave simulation, the clock period (T_CLK) was measured at 50 ns and the DAC waveform period (T_wave) at 16,000 ns (16 us). Following the design rule T_CLK << tau << T_wave, three test values (2 ns, 10 ns, and 50 ns) were selected to evaluate fast, moderate, and slow filter responses.
 
 SIMULATION RESULTS AND WAVEFORM ANALYSIS
+
 Baseline Simulation (Unfiltered DAC Output):
 Prior to adding the RC filter, the unmodified VSDBabySoC pre-synthesis simulation was executed to establish the baseline staircase output.
 
@@ -90,4 +91,5 @@ vvp output/pre_synth_sim/rc_sim_2ns.out
 gtkwave output/pre_synth_sim/rc_2ns.vcd
 
 CONCLUSION
+
 The discrete-time RC low-pass filter was successfully modeled in Verilog and verified against the avsddac output of VSDBabySoC. The simulated waveforms confirm theoretical expectations: smaller time constants preserve fast edges with minimal filtering, while larger time constants provide stronger smoothing at the expense of response speed. Maintaining a fine simulation step size (dt = 1.0 ns) ensured numerical stability and accurate exponential tracking across all test cases.
