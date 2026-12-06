@@ -45,7 +45,7 @@ Response Speed: Very Fast
 
 Smoothing Level: Minimal
 
-Observation: rc_out reacts almost immediately, closely hugging the sharp DAC steps.
+Observation: rc_out reacts almost immediately.
 
 tau = 10 ns
 
