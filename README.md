@@ -45,8 +45,10 @@ Handwritten Calculations:
 
 
 
-<img width="2144" height="3252" alt="calculations" src="https://github.com/user-attachments/assets/494b895c-8c3c-498c-8d00-677c76608ddd" />
-<img width="2520" height="3952" alt="calculations-2" src="https://github.com/user-attachments/assets/4f87ce23-36a9-4cde-88e4-1c658fb857ff" />
+<img width="835" height="1280" alt="Calculations" src="https://github.com/user-attachments/assets/bca3e858-8927-4784-af56-a33e137c3d82" />
+<img width="816" height="1280" alt="Calculations-2" src="https://github.com/user-attachments/assets/1fd6c374-5045-49e3-9a62-806f8151f945" />
+<img width="880" height="1280" alt="think_further_answer" src="https://github.com/user-attachments/assets/ca3a2392-1a7c-41b9-b78e-a8f54237a9d3" />
+
 
 
 
@@ -61,7 +63,7 @@ Prior to adding the RC filter, the unmodified VSDBabySoC pre-synthesis simulatio
 
 RC Filter Performance Comparison:
 
-tau = 2 ns
+tau = 20 ns
 
 Cutoff Frequency (fc): ~79.6 MHz
 
@@ -72,11 +74,12 @@ Smoothing Level: Minimal
 Observation: rc_out reacts almost immediately, closely hugging the sharp DAC steps.
 
 Waveform: 
-<img width="1920" height="923" alt="rc_2ns_output" src="https://github.com/user-attachments/assets/5e13831c-334c-49ae-9971-ea499a1438cf" />
-<img width="1920" height="923" alt="rc_2ns_ouput_zoomed" src="https://github.com/user-attachments/assets/23724a66-0348-4fb3-9f01-8f4c7e50076e" />
+<img width="1920" height="923" alt="rc_20ns" src="https://github.com/user-attachments/assets/b6a75a2d-3e96-4a2c-9ef6-8136f36c15c2" />
+<img width="1920" height="923" alt="rc_20ns_zoomed" src="https://github.com/user-attachments/assets/af3d0887-ed74-4f47-873c-d0bb8cabef36" />
 
 
-tau = 10 ns
+
+tau = 500 ns 
 
 Cutoff Frequency (fc): ~15.9 MHz
 
@@ -87,11 +90,12 @@ Smoothing Level: Balanced
 Observation: Smooth exponential transitions at each step while accurately tracking the overall ramp.
 
 Waveform:
-<img width="1920" height="923" alt="rc_10ns_output" src="https://github.com/user-attachments/assets/1e5fae37-ef9b-4a4a-8cf7-4aea9e213225" />
-<img width="1920" height="923" alt="rc_10ns_output_zoomed" src="https://github.com/user-attachments/assets/58f10b98-f64c-4b1f-a10a-c1a2f5e01424" />
+<img width="1920" height="923" alt="rc_500ns" src="https://github.com/user-attachments/assets/83f88674-05e3-47f0-8b81-82fc57f87293" />
+<img width="1920" height="923" alt="rc_500ns_zoomed" src="https://github.com/user-attachments/assets/e587c19d-9006-4723-acdb-0d1d37abd408" />
 
 
-tau = 50 ns
+
+tau = 5000 ns
 
 Cutoff Frequency (fc): ~3.18 MHz
 
@@ -102,8 +106,8 @@ Smoothing Level: Strong
 Observation: Heavy smoothing of high-frequency steps with a gradual rise and fall response.
 
 Waveform: 
-<img width="1920" height="923" alt="rc_50ns_output" src="https://github.com/user-attachments/assets/58e4f14a-dcf6-4dd3-8b6a-ca010342fae3" />
-<img width="1920" height="923" alt="rc_50ns_output_zoomed" src="https://github.com/user-attachments/assets/fa40f3e6-85d9-4432-be55-7a1929d8882a" />
+<img width="1920" height="923" alt="rc_5000ns" src="https://github.com/user-attachments/assets/3d7f188c-fd96-486f-884e-ee8e4df78201" />
+<img width="1920" height="923" alt="rc_5000ns_zoomed" src="https://github.com/user-attachments/assets/155401ca-ab75-4a32-a45f-255dc8074216" />
 
 
 
