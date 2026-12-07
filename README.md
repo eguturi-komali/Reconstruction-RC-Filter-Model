@@ -65,7 +65,6 @@ RC Filter Performance Comparison:
 
 tau = 20 ns
 
-Cutoff Frequency (fc): ~79.6 MHz
 
 Response Speed: Very Fast
 
@@ -81,7 +80,7 @@ Waveform:
 
 tau = 500 ns 
 
-Cutoff Frequency (fc): ~15.9 MHz
+
 
 Response Speed: Moderate
 
@@ -97,7 +96,7 @@ Waveform:
 
 tau = 5000 ns
 
-Cutoff Frequency (fc): ~3.18 MHz
+
 
 Response Speed: Slow
 
