@@ -102,7 +102,7 @@ Response Speed: Slow
 
 Smoothing Level: Strong
 
-Observation: Heavy smoothing of high-frequency steps with a gradual rise and fall response.
+Observation: Very slow, heavy exponential smoothing at each step that flattens fast switching while lagging behind the overall ramp
 
 Waveform: 
 <img width="1920" height="923" alt="rc_5000ns" src="https://github.com/user-attachments/assets/3d7f188c-fd96-486f-884e-ee8e4df78201" />
